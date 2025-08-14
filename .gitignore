@@ -1,0 +1,6 @@
+# Ignorar la carpeta de dependencias de Node.js
+/backend/node_modules
+
+# Archivos de sistema operativo
+.DS_Store
+Thumbs.db
